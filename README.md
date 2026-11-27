@@ -28,5 +28,5 @@ Data makroekonomi deret waktu kuartalan diolah dan dibandingkan performanya anta
 * **LASSO** menonjol karena memberikan performa prediksi yang kompetitif ($R^2 = 0,6363$ dan $\text{RMSE} = 0,5651$ pada evaluasi model regulasi) sekaligus menyederhanakan model melalui seleksi variabel.
 
 ## Catatan Pengerjaan & Data
-* Data bersumber dari rujukan data resmi/publikasi terkait yang digunakan dalam penyusunan Karya Ilmiah (KAREL) Program Studi Statistika.
+* Data bersumber dari rujukan data resmi/publikasi terkait yang digunakan dalam penyusunan Karya Ilmiah Program Studi Statistika.
 * Skrip Python disusun secara bertahap per tahapan analisis dan hasilnya telah diverifikasi bersama dosen pembimbing.
